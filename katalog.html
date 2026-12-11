@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Tanaman - RuangHijau</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html#beranda" class="logo">RuangHijau</a>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="forum.html" class="nav-link">Forum</a></li>
+          <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
+          <li><a href="katalog.html" class="nav-link active" aria-current="page">Katalog</a></li>
+          <li><a href="perawatan.html" class="nav-link">Perawatan</a></li>
+          <li><a href="diagnosis.html" class="nav-link">Diagnosis Daun</a></li>
+          <li><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<section class="section" id="katalog">
+      <h2 class="section-title">Katalog Tanaman Hias Rumahan</h2>
+      <p class="subtitle">Pilih tingkat kesulitan perawatan untuk menyaring daftar tanaman:</p>
+
+      <div class="filter-bar">
+        <button type="button" class="filter-btn active" data-filter="semua">Semua Tanaman</button>
+        <button type="button" class="filter-btn" data-filter="mudah">Perawatan Mudah</button>
+        <button type="button" class="filter-btn" data-filter="sedang">Perawatan Sedang</button>
+      </div>
+
+      <div class="grid-2" id="daftarTanaman">
+        <article class="card tanaman-item" data-level="mudah">
+          <img src="lindah mertua.jpg" alt="Lidah Mertua (Sansevieria)" class="card-img">
+          <span class="badge badge-mudah">Mudah</span>
+          <h3>Lidah Mertua (Sansevieria)</h3>
+          <p><strong>Cahaya:</strong> Teduh hingga cahaya tidak langsung.</p>
+          <p><strong>Siram:</strong> 1 kali setiap 10–14 hari (tunggu media kering total).</p>
+          <a href="perawatan.html#kalkulator" class="text-link">Hitung Jadwal Siram &rarr;</a>
+        </article>
+
+        <article class="card tanaman-item" data-level="mudah">
+          <img src="media sirih-gading.jpg" alt="Sirih Gading (Epipremnum aureum)" class="card-img">
+          <span class="badge badge-mudah">Mudah</span>
+          <h3>Sirih Gading (Epipremnum aureum)</h3>
+          <p><strong>Cahaya:</strong> Cahaya ruang terang tidak langsung.</p>
+          <p><strong>Siram:</strong> 1–2 kali seminggu saat lapisan atas tanah mengering.</p>
+          <a href="perawatan.html#kalkulator" class="text-link">Hitung Jadwal Siram &rarr;</a>
+        </article>
+
+        <article class="card tanaman-item" data-level="sedang">
+          <img src="Monstera Deliciosa.jpg" alt="Monstera Deliciosa" class="card-img">
+          <span class="badge badge-sedang">Sedang</span>
+          <h3>Monstera Deliciosa</h3>
+          <p><strong>Cahaya:</strong> Terang tidak langsung (hindari matahari siang langsung).</p>
+          <p><strong>Siram:</strong> Setiap 5–7 hari sekali dengan media tanam porous.</p>
+          <a href="perawatan.html#kalkulator" class="text-link">Hitung Jadwal Siram &rarr;</a>
+        </article>
+
+        <article class="card tanaman-item" data-level="sedang">
+          <img src="Calathea Orbifolia.jpg" alt="Calathea Orbifolia" class="card-img">
+          <span class="badge badge-sedang">Sedang</span>
+          <h3>Calathea Orbifolia</h3>
+          <p><strong>Cahaya:</strong> Teduh terang dengan kelembapan udara tinggi.</p>
+          <p><strong>Siram:</strong> 2–3 kali seminggu; jaga tanah tetap lembap tapi tidak becek.</p>
+          <a href="perawatan.html#kalkulator" class="text-link">Hitung Jadwal Siram &rarr;</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-flex">
+      <p>&copy; 2026 RuangHijau - Proyek Akhir Pemrograman Web</p>
+      <a href="index.html#beranda">Kembali ke Beranda &uarr;</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

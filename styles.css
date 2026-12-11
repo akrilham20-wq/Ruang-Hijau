@@ -1,0 +1,480 @@
+/* Reset & Variabel Warna */
+    :root {
+      --primary: #2d6a4f;
+      --primary-dark: #1b4332;
+      --accent: #d8f3dc;
+      --bg: #f8faf9;
+      --text: #1f2933;
+      --muted: #52606d;
+      --white: #ffffff;
+      --border: #d9e2ec;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navigasi */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background-color: var(--accent);
+      color: var(--primary-dark);
+    }
+
+    /* Hero Section */
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(27, 67, 50, 0.96) 0%, rgba(27, 67, 50, 0.8) 52%, rgba(27, 67, 50, 0.38) 100%),
+        url("tanaman-bg.svg") center / cover no-repeat;
+      color: var(--white);
+      padding: 72px 0;
+      text-align: center;
+      scroll-margin-top: 80px;
+    }
+
+    .hero h1 {
+      font-size: 2.25rem;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 26px;
+      color: #e6f4ea;
+      font-size: 1.05rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Tombol */
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--white);
+    }
+
+    .hero .btn-primary {
+      background-color: var(--white);
+      color: var(--primary-dark);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn-outline {
+      border: 2px solid var(--white);
+      color: var(--white);
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Section & Divider */
+    .section {
+      padding: 52px 0;
+      scroll-margin-top: 72px;
+    }
+
+    .section-divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 0;
+    }
+
+    .section-title {
+      font-size: 1.7rem;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    /* Card & Katalog */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      margin: 10px 0 8px;
+      color: var(--primary-dark);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      background-color: var(--accent);
+      display: block;
+    }
+
+    .text-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    .caption {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Forum komentar dan pesan-kesan */
+    #forum {
+      scroll-margin-top: 90px;
+    }
+
+    .forum-card > h2,
+    .forum-card > h3 {
+      margin: 0 0 8px;
+      color: var(--primary-dark);
+    }
+
+    .forum-card > p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .forum-form .form-group {
+      margin-bottom: 12px;
+    }
+
+    .forum-form textarea {
+      resize: vertical;
+    }
+
+    .forum-status {
+      min-height: 1.5em;
+      margin-top: 8px;
+      color: var(--primary-dark);
+      font-size: 0.9rem;
+    }
+
+    .forum-posts {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .forum-post {
+      padding: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .forum-post h4 {
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .forum-post time {
+      display: block;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-bottom: 8px;
+    }
+
+    .forum-empty {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Filter & Badge */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border: 1px solid var(--primary);
+      background: var(--white);
+      color: var(--primary);
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .badge-mudah {
+      background-color: #d8f3dc;
+      color: #1b4332;
+    }
+
+    .badge-sedang {
+      background-color: #fff3cd;
+      color: #7c5800;
+    }
+
+    /* Tabel */
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 16px;
+      margin-bottom: 32px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--primary);
+      color: var(--white);
+    }
+
+    /* Form & Hasil Diagnosis */
+    .form-box {
+      max-width: 680px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .radio-group label,
+    .checkbox-group label {
+      font-weight: 400;
+      margin-bottom: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .result-box {
+      margin-top: 18px;
+      padding: 16px;
+      background-color: var(--accent);
+      border-left: 4px solid var(--primary);
+      border-radius: 8px;
+    }
+
+    .result-box h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+    }
+
+    /* Sitemap */
+    .sitemap-tree {
+      list-style: none;
+      padding-left: 8px;
+    }
+
+    .sitemap-tree > li {
+      margin-bottom: 14px;
+    }
+
+    .sitemap-tree ul {
+      margin-top: 6px;
+      padding-left: 22px;
+      list-style-type: disc;
+      color: var(--muted);
+    }
+
+    .sitemap-tree a {
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .sitemap-tree a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+/* External media and calculator presentation */
+.media-video {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: #000;
+}
+
+.media-audio {
+  display: block;
+  width: 100%;
+  margin: 20px 0;
+}
+
+#kalkulator { scroll-margin-top: 90px; }
+.calculator-title { font-size: 1.4rem; }
+.diagnosis-result { margin-top: 20px; }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum - RuangHijau</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html#beranda" class="logo">RuangHijau</a>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="forum.html" class="nav-link active" aria-current="page">Forum</a></li>
+          <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
+          <li><a href="katalog.html" class="nav-link">Katalog</a></li>
+          <li><a href="perawatan.html" class="nav-link">Perawatan</a></li>
+          <li><a href="diagnosis.html" class="nav-link">Diagnosis Daun</a></li>
+          <li><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="section" id="forum" aria-labelledby="forum-title">
+      <h1 class="section-title" id="forum-title">Forum RuangHijau</h1>
+      <p class="subtitle">Tanya jawab seputar tanaman dan bagikan pesan-kesan Anda. Kiriman tersimpan di browser ini.</p>
+      <div class="grid-2">
+        <section class="card forum-card" id="komentar" aria-labelledby="komentar-title">
+          <h2 id="komentar-title">Forum Komentar</h2>
+          <p>Diskusikan tips atau tanyakan hal seputar perawatan tanaman.</p>
+          <form id="formKomentar" class="forum-form">
+            <div class="form-group">
+              <label for="namaKomentar">Nama</label>
+              <input type="text" id="namaKomentar" name="nama" maxlength="60" required>
+            </div>
+            <div class="form-group">
+              <label for="isiKomentar">Komentar</label>
+              <textarea id="isiKomentar" name="pesan" rows="4" maxlength="1000" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Komentar</button>
+            <p class="forum-status" id="statusKomentar" role="status" aria-live="polite"></p>
+          </form>
+          <div class="forum-posts" id="daftarKomentar" aria-label="Daftar komentar"></div>
+        </section>
+
+        <section class="card forum-card" id="kesan" aria-labelledby="kesan-title">
+          <h2 id="kesan-title">Pesan dan Kesan</h2>
+          <p>Ceritakan pengalaman atau saran Anda untuk RuangHijau.</p>
+          <form id="formKesan" class="forum-form">
+            <div class="form-group">
+              <label for="namaKesan">Nama</label>
+              <input type="text" id="namaKesan" name="nama" maxlength="60" required>
+            </div>
+            <div class="form-group">
+              <label for="isiKesan">Pesan dan kesan</label>
+              <textarea id="isiKesan" name="pesan" rows="4" maxlength="1000" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            <p class="forum-status" id="statusKesan" role="status" aria-live="polite"></p>
+          </form>
+          <div class="forum-posts" id="daftarKesan" aria-label="Daftar pesan dan kesan"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-flex">
+      <p>&copy; 2026 RuangHijau - Proyek Akhir Pemrograman Web</p>
+      <a href="index.html#beranda">Kembali ke Beranda &uarr;</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

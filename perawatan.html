@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan Perawatan - RuangHijau</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html#beranda" class="logo">RuangHijau</a>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="forum.html" class="nav-link">Forum</a></li>
+          <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
+          <li><a href="katalog.html" class="nav-link">Katalog</a></li>
+          <li><a href="perawatan.html" class="nav-link active" aria-current="page">Perawatan</a></li>
+          <li><a href="diagnosis.html" class="nav-link">Diagnosis Daun</a></li>
+          <li><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<section class="section" id="perawatan">
+      <h2 class="section-title">Panduan Dasar Media &amp; Perawatan</h2>
+      <p class="subtitle">Perbandingan kebutuhan media tanam dan kelembapan berdasarkan karakter daun.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspek Perawatan</th>
+              <th>Tanaman Daun Tebal (Sansevieria)</th>
+              <th>Tanaman Daun Tipis (Calathea / Monstera)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Komposisi Media Tanam</strong></td>
+              <td>Sekam bakar, pasir malang, tanah gembur (2:2:1)</td>
+              <td>Sekam bakar, cocopeat, kompos daun (2:1:1)</td>
+            </tr>
+            <tr>
+              <td><strong>Kelembapan Udara</strong></td>
+              <td>Tahan udara kering (40%–50%)</td>
+              <td>Butuh kelembapan tinggi (60%–75%)</td>
+            </tr>
+            <tr>
+              <td><strong>Pemupukan</strong></td>
+              <td>Pupuk NPK seimbang 1 bulan sekali</td>
+              <td>Pupuk daun cair dosis rendah 2 minggu sekali</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="kalkulator" >
+        <h3 class="section-title calculator-title">Kalkulator Jadwal Penyiraman Otomatis</h3>
+        <p class="subtitle">Tentukan frekuensi penyiraman yang pas sesuai jenis tanaman dan kondisi ruangan.</p>
+        <div class="card form-box">
+          <div class="form-group">
+            <label for="jenisTanaman">Pilih Jenis Tanaman:</label>
+            <select id="jenisTanaman">
+              <option value="sansevieria">Lidah Mertua (Sansevieria)</option>
+              <option value="pothos">Sirih Gading (Pothos)</option>
+              <option value="monstera">Monstera Deliciosa</option>
+              <option value="calathea">Calathea Orbifolia</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="lokasiTanam">Lokasi Penempatan Pot:</label>
+            <select id="lokasiTanam">
+              <option value="indoor-ac">Dalam Ruangan Ber-AC (Cenderung Kering)</option>
+              <option value="indoor-non-ac">Dalam Ruangan Tanpa AC (Suhu Normal)</option>
+              <option value="teras">Teras Teduh (Sirkulasi Udara Terbuka)</option>
+            </select>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="hitungJadwalSiram">Hitung Rekomendasi</button>
+
+          <div id="hasilKalkulator" class="result-box" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-flex">
+      <p>&copy; 2026 RuangHijau - Proyek Akhir Pemrograman Web</p>
+      <a href="index.html#beranda">Kembali ke Beranda &uarr;</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

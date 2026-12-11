@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnosis Daun - RuangHijau</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html#beranda" class="logo">RuangHijau</a>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="forum.html" class="nav-link">Forum</a></li>
+          <li><a href="multimedia.html" class="nav-link">Multimedia</a></li>
+          <li><a href="katalog.html" class="nav-link">Katalog</a></li>
+          <li><a href="perawatan.html" class="nav-link">Perawatan</a></li>
+          <li><a href="diagnosis.html" class="nav-link active" aria-current="page">Diagnosis Daun</a></li>
+          <li><a href="sitemap.html" class="nav-link">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+<section class="section" id="konsultasi">
+      <h2 class="section-title">Formulir Diagnosis Masalah Daun</h2>
+      <p class="subtitle">Isi kondisi tanamanmu di bawah ini untuk mendapatkan analisis penyebab dan langkah penanganan awal.</p>
+
+      <form id="formKonsultasi" class="card form-box">
+        <div class="form-group">
+          <label for="namaPemilik">Nama Pemilik Tanaman:</label>
+          <input type="text" id="namaPemilik" placeholder="Masukkan nama Anda">
+        </div>
+
+        <div class="form-group">
+          <label for="emailPemilik">Email (untuk arsip hasil):</label>
+          <input type="email" id="emailPemilik" placeholder="nama@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="tanamanDipilih">Jenis Tanaman Hias:</label>
+          <select id="tanamanDipilih">
+            <option value="Monstera">Monstera</option>
+            <option value="Lidah Mertua">Lidah Mertua</option>
+            <option value="Sirih Gading">Sirih Gading</option>
+            <option value="Calathea">Calathea</option>
+            <option value="Tanaman Lainnya">Tanaman Hias Lainnya</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Kondisi Media Tanam Saat Disentuh:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="kondisiTanah" value="kering"> Kering &amp; berdebu</label>
+            <label><input type="radio" name="kondisiTanah" value="lembab" checked> Lembap normal</label>
+            <label><input type="radio" name="kondisiTanah" value="becek"> Sangat basah / tergenang</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Gejala yang Terlihat pada Daun (boleh pilih lebih dari satu):</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="gejala" value="Daun menguning dari bagian bawah"> Daun menguning dari bagian bawah</label>
+            <label><input type="checkbox" name="gejala" value="Ujung daun kering dan kecokelatan"> Ujung daun kering dan kecokelatan</label>
+            <label><input type="checkbox" name="gejala" value="Muncul bercak hitam/cokelat dengan tepi kuning"> Muncul bercak hitam/cokelat dengan tepi kuning</label>
+            <label><input type="checkbox" name="gejala" value="Daun layu dan menggulung"> Daun layu dan menggulung</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="catatanTambahan">Catatan Tambahan (opsional):</label>
+          <textarea id="catatanTambahan" rows="3" placeholder="Contoh: Baru dipindahkan ke dekat jendela 3 hari lalu..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Analisis Kondisi Tanaman</button>
+      </form>
+
+      <div id="hasilDiagnosis" class="result-box form-box diagnosis-result" hidden></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-flex">
+      <p>&copy; 2026 RuangHijau - Proyek Akhir Pemrograman Web</p>
+      <a href="index.html#beranda">Kembali ke Beranda &uarr;</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
